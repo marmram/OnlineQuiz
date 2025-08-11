@@ -79,8 +79,8 @@ function scoreCalculate() {
         let question = questions[randomIndex]
 
         if (String(selected.value) === String(question.result)
-            && question.result !== undefined
-        ) {
+            && question.result !== undefined ) 
+        {
             score++
         }
 
